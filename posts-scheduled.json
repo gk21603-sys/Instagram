@@ -5247,7 +5247,9 @@
       "#化粧水",
       "#化粧品検定"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "17998101138028228",
+    "published_at": "2026-12-05T08:42:21.382Z"
   },
   {
     "account": "hibanomori",
@@ -5422,7 +5424,9 @@
       "images/stories/daily-2026-12-05.jpg"
     ],
     "hashtags": [],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "17929900575202016",
+    "published_at": "2026-12-05T08:42:21.382Z"
   },
   {
     "account": "hibanomori",

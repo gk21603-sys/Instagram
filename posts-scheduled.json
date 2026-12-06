@@ -5313,7 +5313,9 @@
       "#津軽海峡",
       "#大間マグロ"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18081227339580998",
+    "published_at": "2026-12-06T05:23:03.256Z"
   },
   {
     "account": "hibanomori",
@@ -5440,7 +5442,9 @@
       "images/stories/daily-2026-12-06.jpg"
     ],
     "hashtags": [],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18124060111764199",
+    "published_at": "2026-12-06T05:23:03.256Z"
   },
   {
     "account": "hibanomori",

@@ -5521,7 +5521,9 @@
       "#しみ抜き",
       "#アロマのある暮らし"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18070321877717082",
+    "published_at": "2026-12-09T14:06:15.262Z"
   },
   {
     "account": "hibanomori",
@@ -5552,7 +5554,9 @@
       "#本州最北端",
       "#大間マグロ"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18104780078667672",
+    "published_at": "2026-12-09T14:06:15.262Z"
   },
   {
     "account": "hibanomori",
@@ -5761,7 +5765,9 @@
       "images/stories/daily-2026-12-09.jpg"
     ],
     "hashtags": [],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18115185683524791",
+    "published_at": "2026-12-09T14:06:15.262Z"
   },
   {
     "account": "hibanomori",

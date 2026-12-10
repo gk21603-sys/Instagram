@@ -5587,7 +5587,9 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18118882328612501",
+    "published_at": "2026-12-10T05:26:19.812Z"
   },
   {
     "account": "hibanomori",
@@ -5779,7 +5781,9 @@
       "images/stories/daily-2026-12-10.jpg"
     ],
     "hashtags": [],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18147495769582194",
+    "published_at": "2026-12-10T05:26:19.812Z"
   },
   {
     "account": "hibanomori",

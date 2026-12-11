@@ -5620,7 +5620,9 @@
       "#本州最北端",
       "#大間マグロ"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18481858408185735",
+    "published_at": "2026-12-11T11:20:41.187Z"
   },
   {
     "account": "hibanomori",

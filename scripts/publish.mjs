@@ -190,6 +190,11 @@ async function main() {
   for (const post of posts) {
     if (post.status !== 'approved') continue;
 
+    // ストーリーズは Muse がリンクスタンプ付きで投稿する（2026-12-11〜）。
+    // Graph API ではリンクスタンプを付けられないため、ここでは公開しない。
+    // キューの story エントリには "link"（研究ノート等のURL）を入れること。
+    if (post.type === 'story') continue;
+
     const publishAt = new Date(post.publish_at);
     if (Number.isNaN(publishAt.getTime())) {
       console.error(`publish_at の形式が不正です: ${post.publish_at}`);

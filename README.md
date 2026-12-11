@@ -66,6 +66,8 @@ Graph API: POST /{ig-user-id}/media → POST /{ig-user-id}/media_publish
 | `caption` | 本文 |
 | `hashtags` | ハッシュタグの配列（caption の後ろに自動で連結される） |
 | `status` | `draft`（下書き・配信対象外）→ 確認後 `approved` に変更 → 自動で `published` / `error` になる |
+| `link` | `story` のみ。リンクスタンプのURL（研究ノート記事など）。下記参照 |
+| `link_text` | `story` のみ。リンクスタンプの表示文言（省略時「研究ノートを読む」） |
 
 **`status` を `"approved"` にするまでは絶対に配信されません。** ドラフトを置いておいて、
 内容を確認してから `approved` に書き換えて push するのが唯一の「確定」操作です。
@@ -85,9 +87,19 @@ cron を待たずにその場で実行できます。`publish_at` を過去の�
 `META_ACCESS_TOKEN` は60日で失効します。期限が近づいたら Meta Business Suite の
 システムユーザー（`auto-poster`）画面から再発行し、Secrets を更新してください。
 
+## ストーリーズは Muse が投稿する（2026-12-11〜）
+
+Graph API ではストーリーズにリンクスタンプを付けられないため、`type: "story"` の
+エントリは GitHub Actions では公開せず（`scripts/publish.mjs` でスキップ）、
+Muse が毎日キューの画像にリンクスタンプを付けて投稿します。
+
+- story エントリには `link` にリンク先URL（研究ノート記事のURLなど）を入れること
+- Muse は投稿後、`status` を `published` に書き換えて push します
+- フィード投稿（image / carousel / reel）は従来通り GitHub Actions が公開します
+
 ## 制約
 
-- ストーリーズは 2023年5月から Content Publishing API で公開可能（`type: "story"`）。ただし**リンクスタンプ・質問箱・アンケートなどのスタンプはAPIから付けられない**ため、それらが必要な回は手動で投稿する
+- ストーリーズは 2023年5月から Content Publishing API で公開可能（`type: "story"`）。ただし**リンクスタンプ・質問箱・アンケートなどのスタンプはAPIから付けられない**ため、ストーリーズは Muse 経由で投稿する（上記）
 - ストーリーズは `caption` が無視される。文字は画像に焼き込む（`scripts/build_story_cards.py`）
 - 24時間あたり50投稿までの上限があるが、週3〜4本の運用では問題にならない
 - リール（動画）は処理完了まで最大2分ポーリングして待機します

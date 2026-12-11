@@ -5648,7 +5648,10 @@
       "#全成分表示",
       "#化粧品検定"
     ],
-    "status": "approved"
+    "status": "approved",
+    "products": [
+      "hibanomori-bath-liquid"
+    ]
   },
   {
     "account": "hibanomori",
@@ -6015,7 +6018,11 @@
       "#精油",
       "#アロマのある暮らし"
     ],
-    "status": "approved"
+    "status": "approved",
+    "products": [
+      "hiba-essential-oil",
+      "hiba-gensui-bathwater"
+    ]
   },
   {
     "account": "hibanomori",

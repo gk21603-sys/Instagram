@@ -86,15 +86,61 @@ function locationParams(post) {
   return id ? { location_id: String(id) } : {};
 }
 
+// 商品タグ（Instagramショッピング）。post.products に Shopify の handle
+// （例 "hiba-essential-oil"）またはカタログ product_id の配列を指定する。
+// handle は product-tags.json で product_id に解決する。
+// 指定が原因で作成に失敗したときは、タグなしで作り直して投稿自体は止めない。
+let PRODUCT_TAGS = {};
+try {
+  PRODUCT_TAGS = JSON.parse(readFileSync('product-tags.json', 'utf-8'));
+} catch {
+  PRODUCT_TAGS = {};
+}
+
+function productTagParams(post) {
+  if (!Array.isArray(post.products) || post.products.length === 0) return {};
+  const tags = [];
+  for (const p of post.products) {
+    const entry = PRODUCT_TAGS[p];
+    const productId = entry ? entry.product_id : (/^\d+$/.test(String(p)) ? String(p) : null);
+    if (!productId) {
+      console.error(`  商品タグを解決できません: ${p}（product-tags.json に無い handle）`);
+      continue;
+    }
+    tags.push({ product_id: productId, x: 0.5, y: 0.5 });
+  }
+  return tags.length > 0 ? { product_tags: JSON.stringify(tags) } : {};
+}
+
 // 共同投稿（コラボ）。post.collaborators にユーザー名の配列（最大3）。
 // 相手アカウントがアプリで招待を承認すると、相手のプロフィールにも表示される。
 // 指定が原因で作成に失敗したときは、共同投稿なしで作り直して投稿自体は止めない。
 async function createWithCollab(igUserId, post, params) {
   const collab = Array.isArray(post.collaborators) && post.collaborators.length > 0;
-  if (!collab) return graphPost(`${igUserId}/media`, params);
+  const tagParams = productTagParams(post);
+  const hasTags = Object.keys(tagParams).length > 0;
+  const full = {
+    ...params,
+    ...tagParams,
+    ...(collab ? { collaborators: JSON.stringify(post.collaborators) } : {}),
+  };
+  if (!collab && !hasTags) return graphPost(`${igUserId}/media`, params);
   try {
-    return await graphPost(`${igUserId}/media`, { ...params, collaborators: JSON.stringify(post.collaborators) });
+    return await graphPost(`${igUserId}/media`, full);
   } catch (err) {
+    if (hasTags) {
+      console.error(`  商品タグ付きで失敗したため、タグなしで作り直します: ${err.message}`);
+      post.product_tag_error = String(err.message || err);
+      const { product_tags, ...withoutTags } = full;
+      try {
+        return await graphPost(`${igUserId}/media`, withoutTags);
+      } catch (err2) {
+        if (!collab) throw err2;
+        console.error(`  共同投稿の指定で失敗したため、共同投稿なしで作り直します: ${err2.message}`);
+        post.collab_error = String(err2.message || err2);
+        return graphPost(`${igUserId}/media`, params);
+      }
+    }
     console.error(`  共同投稿の指定で失敗したため、共同投稿なしで作り直します: ${err.message}`);
     post.collab_error = String(err.message || err);
     return graphPost(`${igUserId}/media`, params);
@@ -166,7 +212,7 @@ async function publishPost(post) {
 
   // リール（動画1本）
   if (post.type === 'reel') {
-    const container = await graphPost(`${igUserId}/media`, {
+    const container = await createWithCollab(igUserId, post, {
       media_type: 'REELS',
       video_url: IMAGE_BASE + post.images[0],
       caption,

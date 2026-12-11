@@ -68,6 +68,7 @@ Graph API: POST /{ig-user-id}/media → POST /{ig-user-id}/media_publish
 | `status` | `draft`（下書き・配信対象外）→ 確認後 `approved` に変更 → 自動で `published` / `error` になる |
 | `link` | `story` のみ。リンクスタンプのURL（研究ノート記事など）。下記参照 |
 | `link_text` | `story` のみ。リンクスタンプの表示文言（省略時「研究ノートを読む」） |
+| `products` | フィード投稿（image / carousel / reel）のみ。商品タグを付ける商品の Shopify handle の配列（例 `["hiba-essential-oil"]`）。下記参照 |
 
 **`status` を `"approved"` にするまでは絶対に配信されません。** ドラフトを置いておいて、
 内容を確認してから `approved` に書き換えて push するのが唯一の「確定」操作です。
@@ -103,6 +104,18 @@ Muse が毎日キューの画像にリンクスタンプを付けて投稿しま
 - ストーリーズは `caption` が無視される。文字は画像に焼き込む（`scripts/build_story_cards.py`）
 - 24時間あたり50投稿までの上限があるが、週3〜4本の運用では問題にならない
 - リール（動画）は処理完了まで最大2分ポーリングして待機します
+
+## 商品タグ（Instagramショッピング、2026-12-11〜）
+
+フィード投稿のエントリに `"products": ["hiba-essential-oil", "hiba-gensui-bathwater"]`
+のように Shopify の handle を指定すると、公開時に商品タグが付きます。
+handle は `product-tags.json`（handle → Metaカタログ product_id の対応表、2026-12-11 に
+カタログ検索で作成）で解決します。新しい商品はこのファイルに追記してください
+（product_id はバリアント単位。一部は詰替バリアントのIDですが、タグ先は商品ページです）。
+
+- 商品が写っている投稿・商品紹介の投稿には付ける。風景や地域紹介の投稿には付けない
+- タグ指定が原因で作成に失敗した場合はタグなしで作り直し、`product_tag_error` に理由を残す（投稿自体は止めない）
+- 公開済み投稿への後付けは API ではできない（アプリの編集からのみ）
 
 ## 共同投稿（コラボ）
 

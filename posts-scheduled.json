@@ -5816,7 +5816,11 @@
       "images/stories/daily-2026-12-12.jpg"
     ],
     "hashtags": [],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18226721008339648",
+    "published_at": "2026-12-12T03:25:09.675Z",
+    "link": "https://www.aomori-hiba.com/notes/101.html",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

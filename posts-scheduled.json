@@ -5687,7 +5687,9 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18133790600308579",
+    "published_at": "2026-12-12T20:28:08.914Z"
   },
   {
     "account": "hibanomori",

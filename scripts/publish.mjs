@@ -172,21 +172,35 @@ async function publishPost(post) {
 
   // カルーセル（画像2枚以上 or type:"carousel"）
   if (post.type === 'carousel' || (post.type === 'image' && post.images.length > 1)) {
+    // 商品タグはカルーセル本体ではなく子要素に付ける（本体に付けると「メディアタイプ8が不明」で失敗する）。
+    // 最後の1枚（商品のスライド）に付け、失敗したらタグなしで作り直す。
+    const childTags = productTagParams(post);
     const childIds = [];
-    for (const img of post.images) {
-      const child = await graphPost(`${igUserId}/media`, {
-        image_url: IMAGE_BASE + img,
-        is_carousel_item: 'true',
-      });
+    for (let i = 0; i < post.images.length; i++) {
+      const base = { image_url: IMAGE_BASE + post.images[i], is_carousel_item: 'true' };
+      let child;
+      if (i === post.images.length - 1 && childTags.product_tags) {
+        try {
+          child = await graphPost(`${igUserId}/media`, { ...base, ...childTags });
+        } catch (err) {
+          console.error(`  商品タグ付きの子要素で失敗したため、タグなしで作り直します: ${err.message}`);
+          post.product_tag_error = String(err.message || err);
+          child = await graphPost(`${igUserId}/media`, base);
+        }
+      } else {
+        child = await graphPost(`${igUserId}/media`, base);
+      }
       await waitUntilFinished(child.id);
       childIds.push(child.id);
     }
-    const container = await createWithCollab(igUserId, post, {
+    const { products: _omitProducts, ...postNoTags } = post;
+    const container = await createWithCollab(igUserId, postNoTags, {
       media_type: 'CAROUSEL',
       children: childIds.join(','),
       caption,
       ...loc,
     });
+    if (postNoTags.collab_error) post.collab_error = postNoTags.collab_error;
     await waitUntilFinished(container.id);
     const publish = await graphPost(`${igUserId}/media_publish`, {
       creation_id: container.id,

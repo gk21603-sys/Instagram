@@ -6147,8 +6147,11 @@
       "images/stories/daily-2026-12-15.jpg"
     ],
     "hashtags": [],
-    "status": "approved",
-    "link": "https://www.aomori-hiba.com/notes/150.html"
+    "status": "published",
+    "link": "https://www.aomori-hiba.com/notes/150.html",
+    "published_media_id": "18113678465337927",
+    "published_at": "2026-12-15T03:15:48Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

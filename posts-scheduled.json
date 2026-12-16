@@ -5918,7 +5918,8 @@
       "#玄関掃除",
       "#ヒバチップ"
     ],
-    "status": "approved"
+    "status": "error",
+    "error_message": "Graph API error: {\"message\":\"The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Tuesday, 15-Dec-26 22:17:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABIjC2SZCDyxPhMgFnFBUt8\"}"
   },
   {
     "account": "hibanomori",

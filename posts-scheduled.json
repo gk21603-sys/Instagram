@@ -5982,7 +5982,8 @@
       "#下北半島",
       "#津軽海峡フェリー"
     ],
-    "status": "approved"
+    "status": "error",
+    "error_message": "Graph API error: {\"message\":\"The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Wednesday, 16-Dec-26 20:18:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQHnKCob00GMHu240B3urbC\"}"
   },
   {
     "account": "hibanomori",

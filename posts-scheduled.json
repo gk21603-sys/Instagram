@@ -6014,7 +6014,8 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "error",
+    "error_message": "Graph API error: {\"message\":\"The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Thursday, 17-Dec-26 23:39:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"Al1agQXyHcMfxlF3ezYUudj\"}"
   },
   {
     "account": "hibanomori",

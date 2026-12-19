@@ -6038,11 +6038,14 @@
       "#精油",
       "#アロマのある暮らし"
     ],
-    "status": "approved",
+    "status": "published",
     "products": [
       "hiba-essential-oil",
       "hiba-gensui-bathwater"
-    ]
+    ],
+    "published_media_id": "18133358782850477",
+    "published_at": "2026-12-19T03:22:39Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

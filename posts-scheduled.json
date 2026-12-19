@@ -5862,7 +5862,7 @@
   },
   {
     "account": "hibanomori",
-    "publish_at": "2026-12-15T12:00:00+09:00",
+    "publish_at": "2026-12-20T20:00:00+09:00",
     "type": "carousel",
     "pillar": "O",
     "format": "O-photo",
@@ -5889,12 +5889,11 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "error",
-    "error_message": "Graph API error: {\"message\":\"The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Tuesday, 15-Dec-26 04:24:31 PST.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"AuZ3NhN7kmLj7cklugvDDNd\"}"
+    "status": "approved"
   },
   {
     "account": "hibanomori",
-    "publish_at": "2026-12-16T12:00:00+09:00",
+    "publish_at": "2026-12-21T20:00:00+09:00",
     "type": "carousel",
     "pillar": "U",
     "format": "U-photo",
@@ -5918,12 +5917,11 @@
       "#玄関掃除",
       "#ヒバチップ"
     ],
-    "status": "error",
-    "error_message": "Graph API error: {\"message\":\"The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Tuesday, 15-Dec-26 22:17:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABIjC2SZCDyxPhMgFnFBUt8\"}"
+    "status": "approved"
   },
   {
     "account": "hibanomori",
-    "publish_at": "2026-12-16T20:00:00+09:00",
+    "publish_at": "2026-12-22T20:00:00+09:00",
     "type": "carousel",
     "pillar": "O",
     "format": "O-photo",
@@ -5950,12 +5948,11 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "error",
-    "error_message": "Graph API error: {\"message\":\"The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Wednesday, 16-Dec-26 09:44:35 PST.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQ84Pkc2XrrAMedk9eJOVkU\"}"
+    "status": "approved"
   },
   {
     "account": "hibanomori",
-    "publish_at": "2026-12-17T12:00:00+09:00",
+    "publish_at": "2026-12-24T20:00:00+09:00",
     "type": "carousel",
     "pillar": "O",
     "format": "O-photo",
@@ -5982,12 +5979,11 @@
       "#下北半島",
       "#津軽海峡フェリー"
     ],
-    "status": "error",
-    "error_message": "Graph API error: {\"message\":\"The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Wednesday, 16-Dec-26 20:18:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQHnKCob00GMHu240B3urbC\"}"
+    "status": "approved"
   },
   {
     "account": "hibanomori",
-    "publish_at": "2026-12-18T12:00:00+09:00",
+    "publish_at": "2026-12-25T20:00:00+09:00",
     "type": "carousel",
     "pillar": "O",
     "format": "O-photo",
@@ -6014,8 +6010,7 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "error",
-    "error_message": "Graph API error: {\"message\":\"The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Thursday, 17-Dec-26 23:39:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"Al1agQXyHcMfxlF3ezYUudj\"}"
+    "status": "approved"
   },
   {
     "account": "hibanomori",

@@ -250,10 +250,11 @@ async function main() {
   for (const post of posts) {
     if (post.status !== 'approved') continue;
 
-    // ストーリーズは Muse がリンクスタンプ付きで投稿する（2026-12-11〜）。
-    // Graph API ではリンクスタンプを付けられないため、ここでは公開しない。
-    // キューの story エントリには "link"（研究ノート等のURL）を入れること。
-    if (post.type === 'story') continue;
+    // 投稿実行は Muse が担当する（ストーリーズ 2026-12-11〜、フィード 2026-12-19〜）。
+    // META_ACCESS_TOKEN 失効（2026-12-15）でフィードが止まったため、Actions 経由の投稿は廃止。
+    // キュー（posts-scheduled.json）と画像置き場としてこのリポジトリは引き続き使う。
+    // 商品タグは Muse 経由では付けられないため、products 指定のある投稿はアプリで手動タグ付けする。
+    continue;
 
     const publishAt = new Date(post.publish_at);
     if (Number.isNaN(publishAt.getTime())) {

@@ -6078,6 +6078,7 @@
     ],
     "status": "published",
     "published_media_id": "18150149200514336",
+    "published_at": "2026-12-20T03:07:10Z",
     "published_via": "muse"
   },
   {
@@ -6109,7 +6110,10 @@
       "#青森旅行",
       "#本州最北端"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18145596889614977",
+    "published_at": "2026-12-20T04:33:00Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

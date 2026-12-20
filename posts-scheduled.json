@@ -6078,7 +6078,6 @@
     ],
     "status": "published",
     "published_media_id": "18150149200514336",
-    "published_at": "2026-12-20T03:07:10Z",
     "published_via": "muse"
   },
   {
@@ -6110,10 +6109,7 @@
       "#青森旅行",
       "#本州最北端"
     ],
-    "status": "published",
-    "published_media_id": "18145596889614977",
-    "published_at": "2026-12-20T04:33:00Z",
-    "published_via": "muse"
+    "status": "approved"
   },
   {
     "account": "hibanomori",
@@ -6236,8 +6232,11 @@
       "images/stories/daily-2026-12-20.jpg"
     ],
     "hashtags": [],
-    "status": "approved",
-    "link": "https://www.aomori-hiba.com/notes/136.html"
+    "status": "published",
+    "link": "https://www.aomori-hiba.com/notes/136.html",
+    "published_media_id": "18123204536107594",
+    "published_at": "2026-12-20T03:15:44Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

@@ -5781,6 +5781,31 @@
       "title": "",
       "metrics": {},
       "updated_at": null
+    },
+    "18145596889614977": {
+      "account": "hibanomori",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T04:33:00Z",
+      "type": "carousel",
+      "pillar": "O",
+      "format": "O-photo",
+      "exp": "tags:base4+oma6|topic:travel-list",
+      "note_id": null,
+      "hashtags": [
+        "#ひばの森",
+        "#青森ひば",
+        "#ヒバ",
+        "#大間町",
+        "#下北半島",
+        "#青森温泉",
+        "#下風呂温泉",
+        "#薬研温泉",
+        "#青森旅行",
+        "#本州最北端"
+      ],
+      "title": "大間から行ける、冬に入れる温泉3つ",
+      "metrics": {},
+      "updated_at": null
     }
   },
   "followers": {
@@ -5919,6 +5944,6 @@
       "2026-12-14": 27
     }
   },
-  "fetched_at": "2026-12-20T05:37:49.438Z",
-  "last_error": "The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Saturday, 19-Dec-26 21:37:49 PST."
+  "fetched_at": "2026-12-20T12:51:10.877Z",
+  "last_error": "The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Sunday, 20-Dec-26 04:51:10 PST."
 }

@@ -6076,7 +6076,9 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18150149200514336",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",
@@ -6230,11 +6232,8 @@
       "images/stories/daily-2026-12-20.jpg"
     ],
     "hashtags": [],
-    "status": "published",
-    "link": "https://www.aomori-hiba.com/notes/136.html",
-    "published_media_id": "18123204536107594",
-    "published_at": "2026-12-20T03:15:44Z",
-    "published_via": "muse"
+    "status": "approved",
+    "link": "https://www.aomori-hiba.com/notes/136.html"
   },
   {
     "account": "hibanomori",

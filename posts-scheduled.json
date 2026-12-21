@@ -5889,7 +5889,10 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18124826705094539",
+    "published_at": "2026-12-21T11:07:28Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

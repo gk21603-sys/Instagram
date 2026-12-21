@@ -6143,7 +6143,10 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18066003878802482",
+    "published_at": "2026-12-21T04:50:47Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

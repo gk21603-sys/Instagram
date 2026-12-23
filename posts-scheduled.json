@@ -6329,10 +6329,13 @@
       "#布団干し",
       "#ルームスプレー"
     ],
-    "status": "approved",
+    "status": "published",
     "products": [
       "hibanomori-room-spray"
-    ]
+    ],
+    "published_media_id": "18130886692820206",
+    "published_at": "2026-12-23T03:07:07Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

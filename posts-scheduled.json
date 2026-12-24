@@ -6400,7 +6400,10 @@
       "#冬の青森",
       "#むつ市"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18119078681125434",
+    "published_at": "2026-12-24T03:06:21Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

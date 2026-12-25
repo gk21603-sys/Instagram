@@ -6627,9 +6627,12 @@
       "images/stories/daily-2026-12-25.jpg"
     ],
     "hashtags": [],
-    "status": "approved",
+    "status": "published",
     "caption": "",
-    "link": "https://www.aomori-hiba.com/notes/153.html"
+    "link": "https://www.aomori-hiba.com/notes/153.html",
+    "published_media_id": "18515416996101895",
+    "published_at": "2026-12-25T03:15:57Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

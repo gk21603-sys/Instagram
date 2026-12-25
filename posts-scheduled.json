@@ -5988,7 +5988,10 @@
       "#下北半島",
       "#津軽海峡フェリー"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18134300563949560",
+    "published_at": "2026-12-24T14:02:14Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",
@@ -6400,7 +6403,10 @@
       "#冬の青森",
       "#むつ市"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18119078681125434",
+    "published_at": "2026-12-24T03:06:21Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",
@@ -6431,7 +6437,10 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "17914709784670855",
+    "published_at": "2026-12-25T03:21:04Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",
@@ -6618,12 +6627,9 @@
       "images/stories/daily-2026-12-25.jpg"
     ],
     "hashtags": [],
-    "status": "published",
+    "status": "approved",
     "caption": "",
-    "link": "https://www.aomori-hiba.com/notes/153.html",
-    "published_media_id": "18515416996101895",
-    "published_at": "2026-12-25T03:15:57Z",
-    "published_via": "muse"
+    "link": "https://www.aomori-hiba.com/notes/153.html"
   },
   {
     "account": "hibanomori",

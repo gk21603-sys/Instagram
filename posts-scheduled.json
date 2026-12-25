@@ -6022,7 +6022,10 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "17874190788692704",
+    "published_at": "2026-12-25T11:08:00Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

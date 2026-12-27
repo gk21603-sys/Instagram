@@ -6471,10 +6471,13 @@
       "#線香",
       "#インセンス"
     ],
-    "status": "approved",
+    "status": "published",
     "products": [
       "hiba-okou"
-    ]
+    ],
+    "published_media_id": "18118408490166310",
+    "published_at": "2026-12-26T05:34:34Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",
@@ -6505,7 +6508,10 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "17953347654091850",
+    "published_at": "2026-12-26T11:48:37Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",
@@ -6536,7 +6542,10 @@
       "#恐山",
       "#仏ヶ浦"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18132079603913213",
+    "published_at": "2026-12-27T03:06:22Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

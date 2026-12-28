@@ -6693,9 +6693,12 @@
       "images/stories/daily-2026-12-28.jpg"
     ],
     "hashtags": [],
-    "status": "approved",
+    "status": "published",
     "caption": "",
-    "link": "https://www.aomori-hiba.com/notes/74.html"
+    "link": "https://www.aomori-hiba.com/notes/74.html",
+    "published_media_id": "18082053287463298",
+    "published_at": "2026-12-28T03:16:08Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

@@ -6576,7 +6576,10 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18234670720328507",
+    "published_at": "2026-12-28T03:07:21Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

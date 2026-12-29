@@ -6729,7 +6729,10 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18144569458635083",
+    "published_at": "2026-12-29T03:06:05.481389Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

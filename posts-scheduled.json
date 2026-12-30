@@ -6760,13 +6760,10 @@
       "#加湿",
       "#ヒバチップ"
     ],
-    "status": "published",
+    "status": "approved",
     "products": [
       "hiba-airfreshener-chips"
-    ],
-    "published_media_id": "18406608664161805",
-    "published_at": "2026-12-30T03:06:40Z",
-    "published_via": "muse"
+    ]
   },
   {
     "account": "hibanomori",
@@ -7012,9 +7009,12 @@
       "images/stories/daily-2026-12-30.jpg"
     ],
     "hashtags": [],
-    "status": "approved",
+    "status": "published",
     "caption": "",
-    "link": "https://www.aomori-hiba.com/notes/122.html"
+    "link": "https://www.aomori-hiba.com/notes/122.html",
+    "published_media_id": "18115268786214914",
+    "published_at": "2026-12-30T03:15:58.848Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

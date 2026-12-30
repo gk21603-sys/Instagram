@@ -6760,10 +6760,13 @@
       "#加湿",
       "#ヒバチップ"
     ],
-    "status": "approved",
+    "status": "published",
     "products": [
       "hiba-airfreshener-chips"
-    ]
+    ],
+    "published_media_id": "18406608664161805",
+    "published_at": "2026-12-30T03:06:40Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

@@ -6797,7 +6797,10 @@
       "#本州最北端",
       "#津軽海峡"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "18125610275065152",
+    "published_at": "2026-12-30T11:08:04Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",
@@ -6828,7 +6831,10 @@
       "#大間マグロ",
       "#青森ドライブ"
     ],
-    "status": "approved"
+    "status": "published",
+    "published_media_id": "17877738096648735",
+    "published_at": "2026-12-31T03:06:19Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

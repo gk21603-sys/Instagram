@@ -7069,9 +7069,12 @@
       "images/stories/daily-2027-01-02.jpg"
     ],
     "hashtags": [],
-    "status": "approved",
+    "status": "published",
     "caption": "",
-    "link": "https://www.aomori-hiba.com/notes/55.html"
+    "link": "https://www.aomori-hiba.com/notes/55.html",
+    "published_media_id": "17987933031128974",
+    "published_at": "2027-01-02T03:16:05.759Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",

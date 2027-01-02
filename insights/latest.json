@@ -6437,6 +6437,45 @@
       "title": "",
       "metrics": {},
       "updated_at": null
+    },
+    "18016666271776858": {
+      "account": "hibanomori",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T04:12:10.495409+00:00",
+      "type": "carousel",
+      "pillar": "O",
+      "format": "O-photo",
+      "exp": "tags:base4+oma6|topic:tuna",
+      "note_id": null,
+      "hashtags": [
+        "#ひばの森",
+        "#青森ひば",
+        "#ヒバ",
+        "#大間町",
+        "#大間マグロ",
+        "#大間まぐろ",
+        "#マグロ",
+        "#クロマグロ",
+        "#本州最北端",
+        "#津軽海峡"
+      ],
+      "title": "獲れるクロマグロの約97%は、30kg未満",
+      "metrics": {},
+      "updated_at": null
+    },
+    "17987933031128974": {
+      "account": "hibanomori",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T03:16:05.759Z",
+      "type": "story",
+      "pillar": "S",
+      "format": null,
+      "exp": null,
+      "note_id": 55,
+      "hashtags": [],
+      "title": "",
+      "metrics": {},
+      "updated_at": null
     }
   },
   "followers": {
@@ -6575,6 +6614,6 @@
       "2026-12-14": 27
     }
   },
-  "fetched_at": "2027-01-01T20:28:26.325Z",
-  "last_error": "The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Friday, 01-Jan-27 12:28:26 PST."
+  "fetched_at": "2027-01-02T07:04:48.607Z",
+  "last_error": "The token has expired on Monday, 14-Dec-26 18:25:31 PST. The current time is Friday, 01-Jan-27 23:04:48 PST."
 }

@@ -6896,10 +6896,13 @@
       "#蒸留水",
       "#ヒバ水"
     ],
-    "status": "approved",
+    "status": "published",
     "products": [
       "hiba-gensui-bathwater"
-    ]
+    ],
+    "published_media_id": "18100086557674824",
+    "published_at": "2027-01-02T11:18:00.732583Z",
+    "published_via": "muse"
   },
   {
     "account": "hibanomori",
